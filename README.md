@@ -50,4 +50,4 @@ flutter run
 - LinkedIn: [Jesús Cabrera](https://www.linkedin.com/in/jes%C3%BAs-gregorio-cabrera-marin-09217928/)
 
 ---
-Generado automáticamente. Si quieres que cambie el texto (idioma, más secciones, o agregar badges), dímelo y lo actualizo.
+
