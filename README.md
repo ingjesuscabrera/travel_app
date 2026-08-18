@@ -51,3 +51,7 @@ flutter run
 
 ---
 
+**Donaciones**
+- Si quieres apoyar el desarrollo de esta app puedes hacer una donación vía PayPal: **ingjesuscabrera@gmail.com**
+
+
